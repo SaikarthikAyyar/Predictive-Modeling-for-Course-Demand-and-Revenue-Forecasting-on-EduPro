@@ -78,3 +78,6 @@ The project title is used exactly, with no changes: **Predictive Modeling for Co
 - Research paper title: exactly that title.
 - GitHub repository: `Predictive-Modeling-for-Course-Demand-and-Revenue-Forecasting-on-EduPro` (GitHub does not allow spaces in repo names and turns each space into a hyphen; nothing else changes). Local folder and backup folder use the same name.
 - Streamlit app title: exactly the title.
+
+## 2026-12-17 - Users sheet decision (user)
+Keep 3 sheets only. users.csv is not loaded, validated, used in EDA or used as a feature; it stays in the local read-only backup and out of git.
