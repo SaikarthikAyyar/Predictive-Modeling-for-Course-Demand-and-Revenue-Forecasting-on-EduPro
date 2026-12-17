@@ -1,0 +1,7 @@
+# Versions are pinned to the ones Colab used once the pipeline is verified.
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+plotly

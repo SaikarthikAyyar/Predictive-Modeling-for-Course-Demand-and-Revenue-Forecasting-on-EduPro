@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Not used by the tech spec and contains user emails - kept in the local backup only
+data/raw/users.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
