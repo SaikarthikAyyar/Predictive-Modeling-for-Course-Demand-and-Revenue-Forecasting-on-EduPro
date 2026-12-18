@@ -81,3 +81,15 @@ The project title is used exactly, with no changes: **Predictive Modeling for Co
 
 ## 2026-12-17 - Users sheet decision (user)
 Keep 3 sheets only. users.csv is not loaded, validated, used in EDA or used as a feature; it stays in the local read-only backup and out of git.
+
+## 2026-12-17 - Step 2 design (data preparation)
+- Merge: transactions LEFT JOIN courses (many_to_one) LEFT JOIN teachers[TeacherID, Expertise, YearsOfExperience, TeacherRating] (many_to_one) -> 10,000 x 18, row count asserted unchanged. TeacherName/Age/Gender not carried (not in spec fields).
+- Half: H1 = Jan-Jun (5,011 sales), H2 = Jul-Dec (4,989).
+- Offerings = the 887 course x teacher pairs that sold at least once in 2025 (never-seen pairs are not assumed offered). 192 sold only in H1, 202 only in H2 (no history - the "new offering" case the app also faces), 493 in both.
+- Missing ratings: median fill guard (0 filled today).
+- Sparse enrollments: kept, not dropped (dropping would remove half the data and bias towards big offerings); flagged is_sparse = 2 or fewer sales in the year (444 offerings). Skew handled in step 4 (log target is a candidate).
+- Outputs (data/processed): merged_transactions.csv, offerings.csv, course_summary.csv (60), category_summary.csv (12).
+- Category revenue: AI 202,750.67 highest; Machine Learning 133.38 (only CR00028 is paid); Marketing 0 (all free).
+
+## 2026-12-18 - TeacherName kept as a display label (user)
+TeacherName is carried through merged, offerings and teacher_summary so the app and paper can show names next to IDs. It is a label only: never a model feature (dropped in step 4 like CourseName). Teacher Age and Gender are still not carried. merged = 10,000 x 19, offerings = 887 x 19.
