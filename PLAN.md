@@ -93,3 +93,6 @@ Keep 3 sheets only. users.csv is not loaded, validated, used in EDA or used as a
 
 ## 2026-12-18 - TeacherName kept as a display label (user)
 TeacherName is carried through merged, offerings and teacher_summary so the app and paper can show names next to IDs. It is a label only: never a model feature (dropped in step 4 like CourseName). Teacher Age and Gender are still not carried. merged = 10,000 x 19, offerings = 887 x 19.
+
+## 2026-12-18 - notebooks/ renamed to pipeline_notebooks/ (user)
+The Colab notebooks are the step-by-step pipeline runs with every output visible; src/ holds the same pipeline as importable modules used by the app.

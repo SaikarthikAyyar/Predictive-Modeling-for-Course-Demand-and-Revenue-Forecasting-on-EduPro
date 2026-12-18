@@ -1,7 +1,7 @@
 """Step 2 - merge Courses, Transactions and Teachers; build course x teacher offerings
 with H1 (Jan-Jun) history and H2 (Jul-Dec) targets; course, category and teacher summaries.
 
-Verified in notebooks/02_data_preparation.ipynb.
+Verified in pipeline_notebooks/02_data_preparation.ipynb.
 """
 from pathlib import Path
 

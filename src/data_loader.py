@@ -1,6 +1,6 @@
 """Step 1 - load and validate the Courses, Teachers and Transactions sheets.
 
-Verified in notebooks/01_data_loader.ipynb.
+Verified in pipeline_notebooks/01_data_loader.ipynb.
 """
 import hashlib
 from pathlib import Path
