@@ -96,3 +96,41 @@ TeacherName is carried through merged, offerings and teacher_summary so the app 
 
 ## 2026-12-18 - notebooks/ renamed to pipeline_notebooks/ (user)
 The Colab notebooks are the step-by-step pipeline runs with every output visible; src/ holds the same pipeline as importable modules used by the app.
+
+## 2026-12-18 - Commenting phase (user requirement)
+Order: implementation -> Streamlit hosting -> **commenting phase** -> research paper.
+In the commenting phase the user writes their own line-by-line interpretation comments in every implementation file. Claude checks each comment for (a) a correct explanation of what the line does and why, and (b) whether it shows real understanding; wrong or vague comments are pointed out with the correct reasoning, and the user rewrites them. Code must not change: after commenting, the code is checked to be identical apart from comments, and the pipeline is re-run to confirm the same outputs.
+
+## 2026-12-18 - Final step list (supersedes the numbering above; EDA moved after feature engineering so it can use the bands/buckets)
+| # | Step | File | Status |
+|---|---|---|---|
+| 1 | Load & validate | src/data_loader.py | done |
+| 2 | Data preparation | src/data_preparation.py | done |
+| 3 | Feature engineering | src/feature_engineering.py | in progress |
+| 4 | EDA (figures for paper + app) | src/eda.py | |
+| 5 | Preprocessing (encode, scale, drop correlated/leaky columns, train/test split) | src/preprocessing.py | |
+| 6 | Model training - Linear, Ridge, Lasso, Random Forest, Gradient Boosting (CV tuning) | src/model_training.py | |
+| 7 | Model evaluation - MAE/RMSE/R2 comparison, best model, course & category revenue forecast | src/model_evaluation.py | |
+| 8 | Feature importance - price sensitivity, instructor rating, level & category effects | src/feature_importance.py | |
+| 9 | Streamlit app (model dropdown) | app.py | |
+| 10 | Streamlit Cloud deployment | - | |
+| 11 | Commenting phase (user comments, Claude validates) | all | |
+| 12 | Research paper + executive summary + video, shared via Google Drive | paper/ | |
+
+## 2026-12-18 - Step 3 design (feature engineering)
+Functions take any frame with the needed columns, so the app can run the same code on one user-entered row (history = 0 for a new course).
+- price_band: Free (0) / Low (<=150) / Medium (<=300) / High (>300). Spec says low/medium/high; Free is added because 38 of 60 courses cost 0 and mixing them into Low would hide the paid/free split. Paid thresholds split the 22 paid courses ~7/6/9.
+- duration_bucket: Short (<=15h) / Medium (<=30) / Long (>30) - near the quartile/median cut points of course duration.
+- rating_tier: Low (<=2.5) / Average (<=3.5) / High (>3.5).
+- level_encoded: Beginner 1, Intermediate 2, Advanced 3 (ordinal - the levels have an order).
+- experience_bucket: Junior (<=3y) / Mid (4-8) / Senior (>8).
+- teacher_rating_score: TeacherRating / 5 (0-1).
+- expertise_match_score: 1 if Expertise == CourseCategory else 0. A 0.5 "related field" score was tested and rejected: related pairs average 4.64 H2 enrollments vs 5.00 for no match, so partial credit adds no signal.
+- past_enrollments = h1_enrollments; past_avg_monthly_revenue = h1_revenue / 6; revenue_per_enrollment = h1_revenue / h1_enrollments, CoursePrice when no history (equals CoursePrice for every row since Amount = price - expected to be dropped as redundant in step 5); has_history = h1_enrollments > 0.
+- LEAKAGE: h2_enrollments, h2_revenue (targets), total_enrollments and is_sparse (both include H2) must never be model inputs - dropped in step 5.
+
+## 2026-12-18 - Step 3 done (verified in pipeline_notebooks/03_feature_engineering.ipynb)
+Final column names (user's choice, supersede the design names above): level_encoded -> course_complexity, experience_bucket -> experience_tier, has_history -> has_been_purchased (= purchased at least once in the Jan-Jun history period). teacher_rating_score kept as the spec wording (a "knowledge assessment" name was rejected - TeacherRating is a rating, not a knowledge test).
+Output: data/processed/feature_engineered_df.csv, 887 x 30, 0 missing in the 11 new features. Fixed during review: revenue_per_enrollment bracket bug (fillna was applied to the denominator -> 165 NaN and 37 wrong zeros).
+Checks: price Free 618 / High 105 / Low 89 / Medium 75; duration Long 420 / Medium 296 / Short 171; rating High 370 / Low 302 / Average 215; complexity 1:305 2:228 3:354; experience Junior 282 / Mid 365 / Senior 240; teacher_rating_score 0.21-0.994; expertise matches 298; has_been_purchased 685; past enrollments 5011; past avg monthly revenue total 77174.87; revenue_per_enrollment == CoursePrice on every row (drop in step 5).
+Signal: mean H2 enrollments Senior 14.85 vs Junior 2.36 / Mid 2.08; price band Free 5.23 / Low 6.53 / Medium 5.71 / High 7.11 (weak price effect).
