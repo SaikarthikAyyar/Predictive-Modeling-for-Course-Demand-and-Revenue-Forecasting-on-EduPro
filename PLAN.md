@@ -134,3 +134,21 @@ Final column names (user's choice, supersede the design names above): level_enco
 Output: data/processed/feature_engineered_df.csv, 887 x 30, 0 missing in the 11 new features. Fixed during review: revenue_per_enrollment bracket bug (fillna was applied to the denominator -> 165 NaN and 37 wrong zeros).
 Checks: price Free 618 / High 105 / Low 89 / Medium 75; duration Long 420 / Medium 296 / Short 171; rating High 370 / Low 302 / Average 215; complexity 1:305 2:228 3:354; experience Junior 282 / Mid 365 / Senior 240; teacher_rating_score 0.21-0.994; expertise matches 298; has_been_purchased 685; past enrollments 5011; past avg monthly revenue total 77174.87; revenue_per_enrollment == CoursePrice on every row (drop in step 5).
 Signal: mean H2 enrollments Senior 14.85 vs Junior 2.36 / Mid 2.08; price band Free 5.23 / Low 6.53 / Medium 5.71 / High 7.11 (weak price effect).
+
+## 2026-12-18 - Step 4 design (EDA)
+Inputs: merged_transactions.csv (monthly, category, teacher views) and feature_engineered_df.csv (offering-level demand views). EDA is descriptive over the whole year; nothing here is fed to a model.
+src/eda.py = table functions (reused by the app) + matplotlib figure functions writing PNGs to reports/figures (for the paper). Bands are re-ordered after CSV load with the labels imported from src.feature_engineering.
+Figures: 01 monthly trend (enrollments and revenue as two panels, no dual axis); 02 enrollments vs revenue by category; 03 top-10 teacher share; 04 mean Jul-Dec enrollments by 6 segments (shared y); 05 target distribution (integer bins); 06 Jan-Jun vs Jul-Dec scatter; 07 correlations with both targets. One series per panel -> one color (#257de0), recessive grid, k-formatted revenue.
+Findings (verified locally):
+- No seasonality: monthly enrollments 762-899, revenue 66,984-83,353.
+- Demand is flat across categories (806-916 enrollments) but revenue is not: AI, Business and PM = 60.7% of 911,323.47 - revenue is price-driven, demand is not.
+- Two teachers hold 60.9% of enrollments: Yolanda Levine 30.6% (21 yrs, 4.97) and Kimberly Miller 30.2% (24 yrs, 4.58), 55 offerings each.
+- **The experience effect is mostly these two teachers.** All offerings: Senior 14.85 vs Junior 2.36 / Mid 2.08, YoE corr 0.777, teacher rating 0.542. Without them (777 offerings): Senior 4.11, YoE corr 0.143, rating 0.076; past_enrollments stays strong (0.772). Paper and feature-importance step must say this, not "experience drives demand" in general.
+- Target is heavily skewed: median 1, mean 5.62, max 64; 192 offerings with 0.
+- H1 vs H2 enrollments r = 0.93; past_avg_monthly_revenue vs h2_revenue r = 0.942; price corr with h2_revenue 0.516 but with h2_enrollments only 0.058.
+- matplotlib added to requirements (eda.py imports it; the app may reuse the tables).
+
+## 2026-12-18 - Step 4 done (verified in pipeline_notebooks/04_eda.ipynb)
+src/eda.py = user's code verbatim; 7 PNGs regenerated locally from the module into reports/figures (identical to the Colab output). User kept the spelling `comparision` (category_comparision, plot_category_comparision, 02_category_comparision.png) - later steps and the app must use that name.
+All findings in the step 4 design entry above were reproduced exactly, including the two-teacher check (777 offerings, Senior 4.11, YoE corr 0.143).
+Fixed during review (5 rounds): figure_dir in quotes (saved outside Drive), capitalize without (), yaxis vs xaxis formatter, set_label vs set_xlabel, loop variable shadowing axes, bar(index) vs bar(labels), % on counts, va vs ha, Series.corrwith vs corr, axvline muted=, grid visibe=.
