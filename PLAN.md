@@ -152,3 +152,21 @@ Findings (verified locally):
 src/eda.py = user's code verbatim; 7 PNGs regenerated locally from the module into reports/figures (identical to the Colab output). User kept the spelling `comparision` (category_comparision, plot_category_comparision, 02_category_comparision.png) - later steps and the app must use that name.
 All findings in the step 4 design entry above were reproduced exactly, including the two-teacher check (777 offerings, Senior 4.11, YoE corr 0.143).
 Fixed during review (5 rounds): figure_dir in quotes (saved outside Drive), capitalize without (), yaxis vs xaxis formatter, set_label vs set_xlabel, loop variable shadowing axes, bar(index) vs bar(labels), % on counts, va vs ha, Series.corrwith vs corr, axvline muted=, grid visibe=.
+
+## 2026-12-18 - Step 5 design (preprocessing)
+Unit stays the course x teacher offering (887 rows). Output: data/processed/train.csv and test.csv (IDs + features + both targets); the preprocessor itself is NOT saved here - in step 6 it goes inside each model's Pipeline, so it is re-fitted on training folds only (no CV leakage) and the app feeds raw features to the saved pipeline.
+- Kept for display/aggregation, never features: CourseID, TeacherID, CourseName, TeacherName.
+- Targets: h2_enrollments, h2_revenue. Leakage (dropped): total_enrollments, is_sparse.
+- Redundant (dropped): h1_enrollments (= past_enrollments), h1_revenue (= 6 x past_avg_monthly_revenue), TeacherRating (= 5 x teacher_rating_score), revenue_per_enrollment (= CoursePrice), CourseType (Free exactly when price is 0), CourseLevel (= course_complexity), Expertise (its relation to the course is expertise_match_score; avoids 12 weak one-hot columns on 709 rows).
+- Correlation check |r| > 0.9 over numeric columns: finds exactly the 4 exact duplicates before the drop, none after.
+- Numeric (10, StandardScaler): past_enrollments, past_avg_monthly_revenue, YearsOfExperience, teacher_rating_score, CoursePrice, CourseDuration, CourseRating, course_complexity, expertise_match_score, has_been_purchased.
+- Categorical (5, OneHotEncoder handle_unknown=ignore): CourseCategory (12), price_band (4), duration_bucket (3), rating_tier (3), experience_tier (3) -> 35 model columns.
+- Split: random 80/20, random_state 42 -> 709 / 178. Test: mean H2 enrollments 6.034 (train 5.522), 23 of the 110 top-two-teacher offerings, all 12 categories in both.
+- Scaling fitted on train only: scaler mean of past_enrollments 5.5698 = train mean, not the full-data 5.6494.
+- Open for step 6: revenue = predicted enrollments x price (exact, since Amount = price) vs a separate revenue model - decide with evidence there.
+
+## 2026-12-19 - Step 5 done (verified in pipeline_notebooks/05_preprocessing.ipynb)
+src/preprocessing.py = user's constants and functions verbatim (imports trimmed to the ones the functions use). User's names: build_processor / processor (not "preprocessor"); correlated_pairs parameter is `column` (holds a list).
+train.csv (709 x 21) and test.csv (178 x 21) regenerated locally from the module; same split as Colab (train starts CR00050/TC00042, CR00019/TC00005, CR00005/TC00042).
+Checks all as designed: 4 duplicate pairs before / none after, 9 columns dropped as planned, 35 model columns, scaled means 0 / stds 1 on the 10 numeric columns, scaler mean 5.5698 = train (full data 5.6494), new course -> (1, 35).
+Fixed during review: near-0/1 checks ran over all 35 columns (one-hot columns are not scaled) -> sliced [:, :10]; scaler train-only check added; CourseType reason corrected to "Free exactly when CoursePrice is 0".

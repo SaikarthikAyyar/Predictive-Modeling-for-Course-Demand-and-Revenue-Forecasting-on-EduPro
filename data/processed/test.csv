@@ -1,0 +1,179 @@
+CourseID,TeacherID,CourseName,TeacherName,past_enrollments,past_avg_monthly_revenue,YearsOfExperience,teacher_rating_score,CoursePrice,CourseDuration,CourseRating,course_complexity,expertise_match_score,has_been_purchased,CourseCategory,price_band,duration_bucket,rating_tier,experience_tier,h2_enrollments,h2_revenue
+CR00015,TC00053,Leadership Essentials,Aaron Kirby,0,0.0,9,0.858,285.05,34.78,1.96,1,0,0,Business,Medium,Long,Low,Senior,1,285.05
+CR00044,TC00044,Personal Finance,Barbara Maynard,5,99.2,4,0.522,119.04,23.41,2.75,2,1,1,Finance,Low,Medium,Average,Mid,5,595.2
+CR00029,TC00010,Natural Language Processing,Frances Sanchez,1,0.0,1,0.436,0.0,16.33,1.13,1,0,1,Machine Learning,Free,Medium,Low,Junior,0,0.0
+CR00039,TC00043,Project Planning,John Williams,4,231.14,1,0.21,346.71,3.42,1.23,3,1,1,Project Management,High,Short,Low,Junior,5,1733.55
+CR00036,TC00043,Agile Project Management,John Williams,6,0.0,1,0.21,0.0,15.75,4.68,1,1,1,Project Management,Free,Medium,High,Junior,4,0.0
+CR00002,TC00047,Java Programming,Brad Griffin,4,0.0,4,0.358,0.0,37.7,2.43,2,0,1,Programming,Free,Long,Low,Mid,0,0.0
+CR00028,TC00047,Deep Learning,Brad Griffin,0,0.0,4,0.358,0.78,44.96,3.89,3,0,0,Machine Learning,Low,Long,High,Mid,2,1.56
+CR00032,TC00031,Ethical Hacking,Brenda Mercer,13,0.0,1,0.372,0.0,16.74,2.38,3,1,1,Cybersecurity,Free,Medium,Low,Junior,16,0.0
+CR00049,TC00054,Deep Learning,Shelby Patrick,2,138.50333333333333,7,0.8560000000000001,415.51,28.33,3.11,2,1,1,Artificial Intelligence,High,Medium,Average,Mid,5,2077.55
+CR00006,TC00052,Graphic Design Basics,Susan Johnson,2,92.12333333333332,12,0.686,276.37,48.84,2.72,3,0,1,Design,Medium,Long,Average,Senior,1,276.37
+CR00021,TC00016,Data Analysis with Python,David Carlson,13,0.0,1,0.584,0.0,1.2,3.6,2,1,1,Data Science,Free,Short,High,Junior,9,0.0
+CR00042,TC00044,Investment Strategies,Barbara Maynard,4,0.0,4,0.522,0.0,34.83,4.1,2,1,1,Finance,Free,Long,High,Mid,15,0.0
+CR00013,TC00028,Finance for Startups,Timothy Bailey,23,0.0,3,0.212,0.0,15.84,2.0,3,1,1,Business,Free,Medium,Low,Junior,7,0.0
+CR00033,TC00031,Cybersecurity Fundamentals,Brenda Mercer,18,0.0,1,0.372,0.0,48.25,3.93,2,1,1,Cybersecurity,Free,Long,High,Junior,15,0.0
+CR00016,TC00043,Digital Marketing,John Williams,0,0.0,1,0.21,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Junior,2,0.0
+CR00054,TC00032,Backend Development with Node.js,James Holder,0,0.0,1,0.622,0.0,48.57,3.32,1,0,0,Web Development,Free,Long,Average,Junior,1,0.0
+CR00019,TC00039,Content Marketing,Elizabeth Bishop,1,0.0,7,0.662,0.0,18.0,2.98,3,0,1,Marketing,Free,Medium,Average,Mid,0,0.0
+CR00017,TC00001,SEO Mastery,Leonard Montgomery,0,0.0,6,0.648,0.0,29.37,4.79,3,0,0,Marketing,Free,Medium,High,Mid,1,0.0
+CR00028,TC00042,Deep Learning,Yolanda Levine,55,7.15,21,0.994,0.78,44.96,3.89,3,1,1,Machine Learning,Low,Long,High,Senior,44,34.32
+CR00045,TC00005,Financial Modeling,David Williams,9,0.0,2,0.622,0.0,6.36,1.59,3,1,1,Finance,Free,Short,Low,Junior,4,0.0
+CR00052,TC00057,JavaScript Mastery,Brittany Scott,1,0.0,7,0.688,0.0,40.76,2.2,1,0,1,Web Development,Free,Long,Low,Mid,0,0.0
+CR00059,TC00019,Affiliate Marketing,Tommy Haynes,0,0.0,8,0.6799999999999999,0.0,5.95,4.66,2,1,0,Digital Marketing,Free,Short,High,Mid,3,0.0
+CR00015,TC00037,Leadership Essentials,Debra Escobar,1,47.50833333333333,8,0.8779999999999999,285.05,34.78,1.96,1,0,1,Business,Medium,Long,Low,Mid,0,0.0
+CR00003,TC00044,C++ for Beginners,Barbara Maynard,0,0.0,4,0.522,0.0,19.53,3.85,1,0,0,Programming,Free,Medium,High,Mid,3,0.0
+CR00003,TC00052,C++ for Beginners,Susan Johnson,1,0.0,12,0.686,0.0,19.53,3.85,1,0,1,Programming,Free,Medium,High,Senior,0,0.0
+CR00002,TC00023,Java Programming,Robert Mack,1,0.0,4,0.5980000000000001,0.0,37.7,2.43,2,0,1,Programming,Free,Long,Low,Mid,2,0.0
+CR00032,TC00006,Ethical Hacking,Rebecca Webb,0,0.0,14,0.6719999999999999,0.0,16.74,2.38,3,1,0,Cybersecurity,Free,Medium,Low,Senior,7,0.0
+CR00033,TC00001,Cybersecurity Fundamentals,Leonard Montgomery,3,0.0,6,0.648,0.0,48.25,3.93,2,1,1,Cybersecurity,Free,Long,High,Mid,1,0.0
+CR00035,TC00059,Cyber Threat Intelligence,Noah Stewart,5,0.0,6,0.764,0.0,42.59,4.94,1,1,1,Cybersecurity,Free,Long,High,Mid,7,0.0
+CR00001,TC00050,Python Basics,Alexander Williams,1,78.71333333333332,3,0.682,472.28,11.0,4.74,1,0,1,Programming,High,Short,High,Junior,0,0.0
+CR00005,TC00028,Full Stack Development,Timothy Bailey,0,0.0,3,0.212,0.0,28.68,1.28,1,0,0,Programming,Free,Medium,Low,Junior,1,0.0
+CR00041,TC00039,Financial Accounting,Elizabeth Bishop,4,35.906666666666666,7,0.662,53.86,47.08,2.47,1,1,1,Finance,Low,Long,Low,Mid,1,53.86
+CR00059,TC00002,Affiliate Marketing,Jill Day,11,0.0,9,0.828,0.0,5.95,4.66,2,1,1,Digital Marketing,Free,Short,High,Senior,5,0.0
+CR00011,TC00021,Entrepreneurship 101,Adam Holmes,0,0.0,2,0.798,326.02,11.31,2.69,2,0,0,Business,High,Short,Average,Junior,1,326.02
+CR00060,TC00042,Content Creation,Yolanda Levine,23,0.0,21,0.994,0.0,8.95,2.14,1,0,1,Digital Marketing,Free,Short,Low,Senior,31,0.0
+CR00012,TC00021,Business Strategy,Adam Holmes,0,0.0,2,0.798,487.92,36.01,3.64,3,0,0,Business,High,Long,High,Junior,1,487.92
+CR00051,TC00013,HTML & CSS,Brian Carrillo,0,0.0,6,0.6839999999999999,37.89,24.11,1.3,3,0,0,Web Development,Low,Medium,Low,Mid,1,37.89
+CR00034,TC00006,Data Encryption,Rebecca Webb,2,131.42,14,0.6719999999999999,394.26,47.44,1.35,2,1,1,Cybersecurity,High,Long,Low,Senior,3,1182.78
+CR00010,TC00029,3D Modeling,David Webb,0,0.0,2,0.62,0.0,15.29,4.45,3,0,0,Design,Free,Medium,High,Junior,1,0.0
+CR00010,TC00040,3D Modeling,Kimberly Miller,21,0.0,24,0.916,0.0,15.29,4.45,3,0,1,Design,Free,Medium,High,Senior,31,0.0
+CR00017,TC00030,SEO Mastery,David Aguirre,0,0.0,6,0.602,0.0,29.37,4.79,3,0,0,Marketing,Free,Medium,High,Mid,1,0.0
+CR00044,TC00040,Personal Finance,Kimberly Miller,29,575.36,24,0.916,119.04,23.41,2.75,2,0,1,Finance,Low,Medium,Average,Senior,26,3095.04
+CR00051,TC00035,HTML & CSS,Sharon Jackson,1,6.315,5,0.626,37.89,24.11,1.3,3,0,1,Web Development,Low,Medium,Low,Mid,0,0.0
+CR00004,TC00030,Advanced Python,David Aguirre,1,0.0,6,0.602,0.0,45.13,2.88,1,0,1,Programming,Free,Long,Average,Mid,0,0.0
+CR00060,TC00036,Content Creation,Brenda Mclean,7,0.0,4,0.2779999999999999,0.0,8.95,2.14,1,1,1,Digital Marketing,Free,Short,Low,Mid,3,0.0
+CR00019,TC00051,Content Marketing,John Obrien,1,0.0,2,0.354,0.0,18.0,2.98,3,0,1,Marketing,Free,Medium,Average,Junior,0,0.0
+CR00018,TC00010,Social Media Marketing,Frances Sanchez,2,0.0,1,0.436,0.0,15.44,2.01,3,0,1,Marketing,Free,Medium,Low,Junior,1,0.0
+CR00054,TC00029,Backend Development with Node.js,David Webb,2,0.0,2,0.62,0.0,48.57,3.32,1,0,1,Web Development,Free,Long,Average,Junior,0,0.0
+CR00004,TC00003,Advanced Python,Amber Torres,1,0.0,4,0.312,0.0,45.13,2.88,1,0,1,Programming,Free,Long,Average,Mid,0,0.0
+CR00002,TC00056,Java Programming,Alexis Everett,15,0.0,9,0.79,0.0,37.7,2.43,2,1,1,Programming,Free,Long,Low,Senior,9,0.0
+CR00026,TC00007,Intro to Machine Learning,Angela Beard,5,0.0,6,0.8720000000000001,0.0,47.7,4.73,2,1,1,Machine Learning,Free,Long,High,Mid,3,0.0
+CR00015,TC00056,Leadership Essentials,Alexis Everett,1,47.50833333333333,9,0.79,285.05,34.78,1.96,1,0,1,Business,Medium,Long,Low,Senior,0,0.0
+CR00045,TC00023,Financial Modeling,Robert Mack,4,0.0,4,0.5980000000000001,0.0,6.36,1.59,3,1,1,Finance,Free,Short,Low,Mid,5,0.0
+CR00041,TC00048,Financial Accounting,Theresa Gonzalez,1,8.976666666666667,7,0.636,53.86,47.08,2.47,1,1,1,Finance,Low,Long,Low,Mid,0,0.0
+CR00009,TC00060,Web Design Fundamentals,Benjamin Gray,0,0.0,14,0.6639999999999999,0.0,48.19,4.51,1,0,0,Design,Free,Long,High,Senior,1,0.0
+CR00015,TC00033,Leadership Essentials,Wesley Garcia,1,47.50833333333333,12,0.808,285.05,34.78,1.96,1,0,1,Business,Medium,Long,Low,Senior,0,0.0
+CR00051,TC00015,HTML & CSS,John Armstrong,0,0.0,7,0.614,37.89,24.11,1.3,3,0,0,Web Development,Low,Medium,Low,Mid,1,37.89
+CR00039,TC00014,Project Planning,Susan Randolph,5,288.925,3,0.49,346.71,3.42,1.23,3,1,1,Project Management,High,Short,Low,Junior,2,693.42
+CR00027,TC00007,Neural Networks,Angela Beard,4,0.0,6,0.8720000000000001,0.0,9.3,1.81,3,1,1,Machine Learning,Free,Short,Low,Mid,5,0.0
+CR00027,TC00042,Neural Networks,Yolanda Levine,42,0.0,21,0.994,0.0,9.3,1.81,3,1,1,Machine Learning,Free,Short,Low,Senior,48,0.0
+CR00029,TC00026,Natural Language Processing,Patrick Wilson,1,0.0,1,0.5660000000000001,0.0,16.33,1.13,1,0,1,Machine Learning,Free,Medium,Low,Junior,0,0.0
+CR00017,TC00051,SEO Mastery,John Obrien,1,0.0,2,0.354,0.0,29.37,4.79,3,0,1,Marketing,Free,Medium,High,Junior,0,0.0
+CR00031,TC00031,Network Security,Brenda Mercer,13,0.0,1,0.372,0.0,26.52,1.91,2,1,1,Cybersecurity,Free,Medium,Low,Junior,20,0.0
+CR00028,TC00007,Deep Learning,Angela Beard,3,0.3899999999999999,6,0.8720000000000001,0.78,44.96,3.89,3,1,1,Machine Learning,Low,Long,High,Mid,2,1.56
+CR00049,TC00040,Deep Learning,Kimberly Miller,18,1246.53,24,0.916,415.51,28.33,3.11,2,0,1,Artificial Intelligence,High,Medium,Average,Senior,21,8725.71
+CR00036,TC00040,Agile Project Management,Kimberly Miller,32,0.0,24,0.916,0.0,15.75,4.68,1,0,1,Project Management,Free,Medium,High,Senior,24,0.0
+CR00056,TC00038,Google Ads Mastery,Jeffrey Clark,7,247.78833333333333,1,0.476,212.39,22.89,3.15,3,1,1,Digital Marketing,Medium,Medium,Average,Junior,2,424.78
+CR00054,TC00045,Backend Development with Node.js,Emily Gutierrez,0,0.0,5,0.214,0.0,48.57,3.32,1,1,0,Web Development,Free,Long,Average,Mid,2,0.0
+CR00017,TC00006,SEO Mastery,Rebecca Webb,3,0.0,14,0.6719999999999999,0.0,29.37,4.79,3,0,1,Marketing,Free,Medium,High,Senior,1,0.0
+CR00054,TC00057,Backend Development with Node.js,Brittany Scott,1,0.0,7,0.688,0.0,48.57,3.32,1,0,1,Web Development,Free,Long,Average,Mid,0,0.0
+CR00005,TC00044,Full Stack Development,Barbara Maynard,0,0.0,4,0.522,0.0,28.68,1.28,1,0,0,Programming,Free,Medium,Low,Mid,1,0.0
+CR00016,TC00044,Digital Marketing,Barbara Maynard,0,0.0,4,0.522,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Mid,1,0.0
+CR00029,TC00007,Natural Language Processing,Angela Beard,4,0.0,6,0.8720000000000001,0.0,16.33,1.13,1,1,1,Machine Learning,Free,Medium,Low,Mid,7,0.0
+CR00059,TC00020,Affiliate Marketing,Tara Reynolds,2,0.0,10,0.646,0.0,5.95,4.66,2,1,1,Digital Marketing,Free,Short,High,Senior,1,0.0
+CR00003,TC00042,C++ for Beginners,Yolanda Levine,18,0.0,21,0.994,0.0,19.53,3.85,1,0,1,Programming,Free,Medium,High,Senior,21,0.0
+CR00056,TC00020,Google Ads Mastery,Tara Reynolds,1,35.39833333333333,10,0.646,212.39,22.89,3.15,3,1,1,Digital Marketing,Medium,Medium,Average,Senior,1,212.39
+CR00008,TC00039,Photoshop Mastery,Elizabeth Bishop,0,0.0,7,0.662,0.0,2.87,1.52,3,0,0,Design,Free,Short,Low,Mid,1,0.0
+CR00028,TC00051,Deep Learning,John Obrien,0,0.0,2,0.354,0.78,44.96,3.89,3,0,0,Machine Learning,Low,Long,High,Junior,1,0.78
+CR00053,TC00019,React for Beginners,Tommy Haynes,0,0.0,8,0.6799999999999999,0.0,40.07,2.67,3,0,0,Web Development,Free,Long,Average,Mid,1,0.0
+CR00011,TC00002,Entrepreneurship 101,Jill Day,1,54.336666666666666,9,0.828,326.02,11.31,2.69,2,0,1,Business,High,Short,Average,Senior,0,0.0
+CR00011,TC00033,Entrepreneurship 101,Wesley Garcia,2,108.67333333333332,12,0.808,326.02,11.31,2.69,2,0,1,Business,High,Short,Average,Senior,2,652.04
+CR00030,TC00016,Reinforcement Learning,David Carlson,1,0.0,1,0.584,0.0,38.49,1.73,2,0,1,Machine Learning,Free,Long,Low,Junior,0,0.0
+CR00045,TC00048,Financial Modeling,Theresa Gonzalez,1,0.0,7,0.636,0.0,6.36,1.59,3,1,1,Finance,Free,Short,Low,Mid,0,0.0
+CR00016,TC00001,Digital Marketing,Leonard Montgomery,0,0.0,6,0.648,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Mid,1,0.0
+CR00032,TC00001,Ethical Hacking,Leonard Montgomery,4,0.0,6,0.648,0.0,16.74,2.38,3,1,1,Cybersecurity,Free,Medium,Low,Mid,4,0.0
+CR00029,TC00014,Natural Language Processing,Susan Randolph,0,0.0,3,0.49,0.0,16.33,1.13,1,0,0,Machine Learning,Free,Medium,Low,Junior,1,0.0
+CR00018,TC00040,Social Media Marketing,Kimberly Miller,24,0.0,24,0.916,0.0,15.44,2.01,3,0,1,Marketing,Free,Medium,Low,Senior,28,0.0
+CR00004,TC00013,Advanced Python,Brian Carrillo,0,0.0,6,0.6839999999999999,0.0,45.13,2.88,1,0,0,Programming,Free,Long,Average,Mid,1,0.0
+CR00014,TC00058,Sales Mastery,Andrew Anderson,1,0.0,7,0.742,0.0,22.29,3.15,3,0,1,Business,Free,Medium,Average,Mid,0,0.0
+CR00011,TC00007,Entrepreneurship 101,Angela Beard,0,0.0,6,0.8720000000000001,326.02,11.31,2.69,2,0,0,Business,High,Short,Average,Mid,2,652.04
+CR00054,TC00049,Backend Development with Node.js,Valerie Wiley,1,0.0,6,0.692,0.0,48.57,3.32,1,0,1,Web Development,Free,Long,Average,Mid,2,0.0
+CR00020,TC00038,Email Marketing,Jeffrey Clark,0,0.0,1,0.476,0.0,46.25,4.11,2,0,0,Marketing,Free,Long,High,Junior,2,0.0
+CR00059,TC00042,Affiliate Marketing,Yolanda Levine,25,0.0,21,0.994,0.0,5.95,4.66,2,0,1,Digital Marketing,Free,Short,High,Senior,19,0.0
+CR00017,TC00016,SEO Mastery,David Carlson,0,0.0,1,0.584,0.0,29.37,4.79,3,0,0,Marketing,Free,Medium,High,Junior,2,0.0
+CR00016,TC00053,Digital Marketing,Aaron Kirby,8,0.0,9,0.858,0.0,42.68,4.72,2,1,1,Marketing,Free,Long,High,Senior,8,0.0
+CR00012,TC00053,Business Strategy,Aaron Kirby,1,81.32000000000001,9,0.858,487.92,36.01,3.64,3,0,1,Business,High,Long,High,Senior,1,487.92
+CR00018,TC00015,Social Media Marketing,John Armstrong,1,0.0,7,0.614,0.0,15.44,2.01,3,0,1,Marketing,Free,Medium,Low,Mid,2,0.0
+CR00030,TC00017,Reinforcement Learning,Brian Perez,1,0.0,4,0.466,0.0,38.49,1.73,2,0,1,Machine Learning,Free,Long,Low,Mid,1,0.0
+CR00016,TC00006,Digital Marketing,Rebecca Webb,0,0.0,14,0.6719999999999999,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Senior,1,0.0
+CR00016,TC00034,Digital Marketing,Brandon Dawson,1,0.0,3,0.558,0.0,42.68,4.72,2,0,1,Marketing,Free,Long,High,Junior,2,0.0
+CR00013,TC00054,Finance for Startups,Shelby Patrick,2,0.0,7,0.8560000000000001,0.0,15.84,2.0,3,0,1,Business,Free,Medium,Low,Mid,0,0.0
+CR00015,TC00011,Leadership Essentials,Carol Edwards,1,47.50833333333333,8,0.71,285.05,34.78,1.96,1,0,1,Business,Medium,Long,Low,Mid,1,285.05
+CR00056,TC00035,Google Ads Mastery,Sharon Jackson,2,70.79666666666667,5,0.626,212.39,22.89,3.15,3,1,1,Digital Marketing,Medium,Medium,Average,Mid,1,212.39
+CR00042,TC00042,Investment Strategies,Yolanda Levine,24,0.0,21,0.994,0.0,34.83,4.1,2,0,1,Finance,Free,Long,High,Senior,25,0.0
+CR00024,TC00008,Big Data Analytics,Steven Walker,12,235.36,15,0.708,117.68,48.09,2.57,3,1,1,Data Science,Low,Long,Average,Senior,13,1529.84
+CR00044,TC00037,Personal Finance,Debra Escobar,11,218.24,8,0.8779999999999999,119.04,23.41,2.75,2,1,1,Finance,Low,Medium,Average,Mid,15,1785.6
+CR00006,TC00049,Graphic Design Basics,Valerie Wiley,1,46.06166666666667,6,0.692,276.37,48.84,2.72,3,0,1,Design,Medium,Long,Average,Mid,0,0.0
+CR00012,TC00059,Business Strategy,Noah Stewart,1,81.32000000000001,6,0.764,487.92,36.01,3.64,3,0,1,Business,High,Long,High,Mid,0,0.0
+CR00059,TC00040,Affiliate Marketing,Kimberly Miller,27,0.0,24,0.916,0.0,5.95,4.66,2,0,1,Digital Marketing,Free,Short,High,Senior,17,0.0
+CR00004,TC00051,Advanced Python,John Obrien,1,0.0,2,0.354,0.0,45.13,2.88,1,0,1,Programming,Free,Long,Average,Junior,0,0.0
+CR00010,TC00060,3D Modeling,Benjamin Gray,1,0.0,14,0.6639999999999999,0.0,15.29,4.45,3,0,1,Design,Free,Medium,High,Senior,0,0.0
+CR00016,TC00031,Digital Marketing,Brenda Mercer,1,0.0,1,0.372,0.0,42.68,4.72,2,0,1,Marketing,Free,Long,High,Junior,0,0.0
+CR00024,TC00042,Big Data Analytics,Yolanda Levine,28,549.1733333333333,21,0.994,117.68,48.09,2.57,3,0,1,Data Science,Low,Long,Average,Senior,28,3295.04
+CR00013,TC00012,Finance for Startups,Christopher Nelson,0,0.0,2,0.77,0.0,15.84,2.0,3,0,0,Business,Free,Medium,Low,Junior,1,0.0
+CR00023,TC00010,Machine Learning Fundamentals,Frances Sanchez,9,0.0,1,0.436,0.0,9.71,3.02,2,1,1,Data Science,Free,Short,Average,Junior,11,0.0
+CR00020,TC00052,Email Marketing,Susan Johnson,1,0.0,12,0.686,0.0,46.25,4.11,2,0,1,Marketing,Free,Long,High,Senior,0,0.0
+CR00004,TC00016,Advanced Python,David Carlson,1,0.0,1,0.584,0.0,45.13,2.88,1,0,1,Programming,Free,Long,Average,Junior,0,0.0
+CR00040,TC00042,Leadership in Projects,Yolanda Levine,32,1749.28,21,0.994,327.99,12.13,1.51,1,0,1,Project Management,High,Short,Low,Senior,23,7543.77
+CR00046,TC00027,AI for Beginners,Laurie Michael,11,454.85,3,0.31,248.1,9.4,1.2,1,1,1,Artificial Intelligence,Medium,Short,Low,Junior,10,2481.0
+CR00006,TC00042,Graphic Design Basics,Yolanda Levine,26,1197.6033333333332,21,0.994,276.37,48.84,2.72,3,0,1,Design,Medium,Long,Average,Senior,26,7185.62
+CR00006,TC00040,Graphic Design Basics,Kimberly Miller,25,1151.5416666666667,24,0.916,276.37,48.84,2.72,3,0,1,Design,Medium,Long,Average,Senior,18,4974.66
+CR00027,TC00043,Neural Networks,John Williams,0,0.0,1,0.21,0.0,9.3,1.81,3,0,0,Machine Learning,Free,Short,Low,Junior,2,0.0
+CR00054,TC00026,Backend Development with Node.js,Patrick Wilson,3,0.0,1,0.5660000000000001,0.0,48.57,3.32,1,1,1,Web Development,Free,Long,Average,Junior,5,0.0
+CR00003,TC00038,C++ for Beginners,Jeffrey Clark,2,0.0,1,0.476,0.0,19.53,3.85,1,0,1,Programming,Free,Medium,High,Junior,1,0.0
+CR00031,TC00012,Network Security,Christopher Nelson,0,0.0,2,0.77,0.0,26.52,1.91,2,1,0,Cybersecurity,Free,Medium,Low,Junior,3,0.0
+CR00026,TC00034,Intro to Machine Learning,Brandon Dawson,1,0.0,3,0.558,0.0,47.7,4.73,2,0,1,Machine Learning,Free,Long,High,Junior,0,0.0
+CR00010,TC00051,3D Modeling,John Obrien,8,0.0,2,0.354,0.0,15.29,4.45,3,1,1,Design,Free,Medium,High,Junior,8,0.0
+CR00017,TC00045,SEO Mastery,Emily Gutierrez,0,0.0,5,0.214,0.0,29.37,4.79,3,0,0,Marketing,Free,Medium,High,Mid,1,0.0
+CR00003,TC00040,C++ for Beginners,Kimberly Miller,23,0.0,24,0.916,0.0,19.53,3.85,1,0,1,Programming,Free,Medium,High,Senior,46,0.0
+CR00046,TC00041,AI for Beginners,Kevin Simpson,4,165.4,7,0.71,248.1,9.4,1.2,1,1,1,Artificial Intelligence,Medium,Short,Low,Mid,1,248.1
+CR00057,TC00036,SEO for E-commerce,Brenda Mclean,3,88.67,4,0.2779999999999999,177.34,49.73,3.89,3,1,1,Digital Marketing,Medium,Long,High,Mid,3,532.02
+CR00033,TC00040,Cybersecurity Fundamentals,Kimberly Miller,53,0.0,24,0.916,0.0,48.25,3.93,2,1,1,Cybersecurity,Free,Long,High,Senior,44,0.0
+CR00016,TC00020,Digital Marketing,Tara Reynolds,0,0.0,10,0.646,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Senior,1,0.0
+CR00014,TC00041,Sales Mastery,Kevin Simpson,2,0.0,7,0.71,0.0,22.29,3.15,3,0,1,Business,Free,Medium,Average,Mid,1,0.0
+CR00012,TC00007,Business Strategy,Angela Beard,2,162.64,6,0.8720000000000001,487.92,36.01,3.64,3,0,1,Business,High,Long,High,Mid,1,487.92
+CR00015,TC00058,Leadership Essentials,Andrew Anderson,1,47.50833333333333,7,0.742,285.05,34.78,1.96,1,0,1,Business,Medium,Long,Low,Mid,1,285.05
+CR00003,TC00010,C++ for Beginners,Frances Sanchez,1,0.0,1,0.436,0.0,19.53,3.85,1,0,1,Programming,Free,Medium,High,Junior,1,0.0
+CR00040,TC00040,Leadership in Projects,Kimberly Miller,26,1421.29,24,0.916,327.99,12.13,1.51,1,0,1,Project Management,High,Short,Low,Senior,31,10167.69
+CR00028,TC00016,Deep Learning,David Carlson,1,0.13,1,0.584,0.78,44.96,3.89,3,0,1,Machine Learning,Low,Long,High,Junior,0,0.0
+CR00018,TC00050,Social Media Marketing,Alexander Williams,2,0.0,3,0.682,0.0,15.44,2.01,3,0,1,Marketing,Free,Medium,Low,Junior,0,0.0
+CR00058,TC00013,Social Media Strategy,Brian Carrillo,1,0.0,6,0.6839999999999999,0.0,1.46,4.44,1,1,1,Digital Marketing,Free,Short,High,Mid,2,0.0
+CR00060,TC00035,Content Creation,Sharon Jackson,1,0.0,5,0.626,0.0,8.95,2.14,1,1,1,Digital Marketing,Free,Short,Low,Mid,2,0.0
+CR00008,TC00047,Photoshop Mastery,Brad Griffin,9,0.0,4,0.358,0.0,2.87,1.52,3,1,1,Design,Free,Short,Low,Mid,4,0.0
+CR00010,TC00052,3D Modeling,Susan Johnson,0,0.0,12,0.686,0.0,15.29,4.45,3,0,0,Design,Free,Medium,High,Senior,3,0.0
+CR00002,TC00028,Java Programming,Timothy Bailey,2,0.0,3,0.212,0.0,37.7,2.43,2,0,1,Programming,Free,Long,Low,Junior,1,0.0
+CR00002,TC00025,Java Programming,Justin Pham,1,0.0,4,0.434,0.0,37.7,2.43,2,0,1,Programming,Free,Long,Low,Mid,0,0.0
+CR00042,TC00040,Investment Strategies,Kimberly Miller,27,0.0,24,0.916,0.0,34.83,4.1,2,0,1,Finance,Free,Long,High,Senior,21,0.0
+CR00019,TC00017,Content Marketing,Brian Perez,0,0.0,4,0.466,0.0,18.0,2.98,3,0,0,Marketing,Free,Medium,Average,Mid,1,0.0
+CR00028,TC00004,Deep Learning,Kristi Scott,1,0.13,9,0.8779999999999999,0.78,44.96,3.89,3,1,1,Machine Learning,Low,Long,High,Senior,6,4.68
+CR00015,TC00040,Leadership Essentials,Kimberly Miller,20,950.1666666666666,24,0.916,285.05,34.78,1.96,1,0,1,Business,Medium,Long,Low,Senior,20,5701.0
+CR00005,TC00025,Full Stack Development,Justin Pham,1,0.0,4,0.434,0.0,28.68,1.28,1,0,1,Programming,Free,Medium,Low,Mid,1,0.0
+CR00004,TC00015,Advanced Python,John Armstrong,0,0.0,7,0.614,0.0,45.13,2.88,1,0,0,Programming,Free,Long,Average,Mid,1,0.0
+CR00009,TC00001,Web Design Fundamentals,Leonard Montgomery,1,0.0,6,0.648,0.0,48.19,4.51,1,0,1,Design,Free,Long,High,Mid,0,0.0
+CR00010,TC00013,3D Modeling,Brian Carrillo,1,0.0,6,0.6839999999999999,0.0,15.29,4.45,3,0,1,Design,Free,Medium,High,Mid,0,0.0
+CR00004,TC00023,Advanced Python,Robert Mack,0,0.0,4,0.5980000000000001,0.0,45.13,2.88,1,0,0,Programming,Free,Long,Average,Mid,1,0.0
+CR00016,TC00026,Digital Marketing,Patrick Wilson,0,0.0,1,0.5660000000000001,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Junior,1,0.0
+CR00019,TC00050,Content Marketing,Alexander Williams,0,0.0,3,0.682,0.0,18.0,2.98,3,0,0,Marketing,Free,Medium,Average,Junior,1,0.0
+CR00030,TC00042,Reinforcement Learning,Yolanda Levine,43,0.0,21,0.994,0.0,38.49,1.73,2,1,1,Machine Learning,Free,Long,Low,Senior,64,0.0
+CR00018,TC00020,Social Media Marketing,Tara Reynolds,0,0.0,10,0.646,0.0,15.44,2.01,3,0,0,Marketing,Free,Medium,Low,Senior,1,0.0
+CR00035,TC00055,Cyber Threat Intelligence,Alison Wilson,2,0.0,12,0.706,0.0,42.59,4.94,1,1,1,Cybersecurity,Free,Long,High,Senior,2,0.0
+CR00026,TC00022,Intro to Machine Learning,John Holmes,1,0.0,3,0.5,0.0,47.7,4.73,2,0,1,Machine Learning,Free,Long,High,Junior,0,0.0
+CR00001,TC00016,Python Basics,David Carlson,1,78.71333333333332,1,0.584,472.28,11.0,4.74,1,0,1,Programming,High,Short,High,Junior,1,472.28
+CR00003,TC00019,C++ for Beginners,Tommy Haynes,0,0.0,8,0.6799999999999999,0.0,19.53,3.85,1,0,0,Programming,Free,Medium,High,Mid,1,0.0
+CR00013,TC00007,Finance for Startups,Angela Beard,0,0.0,6,0.8720000000000001,0.0,15.84,2.0,3,0,0,Business,Free,Medium,Low,Mid,1,0.0
+CR00022,TC00042,Data Visualization,Yolanda Levine,28,0.0,21,0.994,0.0,32.64,3.65,1,0,1,Data Science,Free,Long,High,Senior,22,0.0
+CR00016,TC00028,Digital Marketing,Timothy Bailey,0,0.0,3,0.212,0.0,42.68,4.72,2,0,0,Marketing,Free,Long,High,Junior,1,0.0
+CR00017,TC00053,SEO Mastery,Aaron Kirby,14,0.0,9,0.858,0.0,29.37,4.79,3,1,1,Marketing,Free,Medium,High,Senior,12,0.0
+CR00004,TC00056,Advanced Python,Alexis Everett,10,0.0,9,0.79,0.0,45.13,2.88,1,1,1,Programming,Free,Long,Average,Senior,15,0.0
+CR00046,TC00011,AI for Beginners,Carol Edwards,2,82.7,8,0.71,248.1,9.4,1.2,1,1,1,Artificial Intelligence,Medium,Short,Low,Mid,4,992.4
+CR00030,TC00043,Reinforcement Learning,John Williams,0,0.0,1,0.21,0.0,38.49,1.73,2,0,0,Machine Learning,Free,Long,Low,Junior,3,0.0
+CR00058,TC00002,Social Media Strategy,Jill Day,5,0.0,9,0.828,0.0,1.46,4.44,1,1,1,Digital Marketing,Free,Short,High,Senior,10,0.0
+CR00020,TC00031,Email Marketing,Brenda Mercer,1,0.0,1,0.372,0.0,46.25,4.11,2,0,1,Marketing,Free,Long,High,Junior,0,0.0
+CR00033,TC00032,Cybersecurity Fundamentals,James Holder,2,0.0,1,0.622,0.0,48.25,3.93,2,1,1,Cybersecurity,Free,Long,High,Junior,2,0.0
+CR00002,TC00015,Java Programming,John Armstrong,1,0.0,7,0.614,0.0,37.7,2.43,2,0,1,Programming,Free,Long,Low,Mid,0,0.0
+CR00004,TC00028,Advanced Python,Timothy Bailey,0,0.0,3,0.212,0.0,45.13,2.88,1,0,0,Programming,Free,Long,Average,Junior,1,0.0
+CR00001,TC00026,Python Basics,Patrick Wilson,1,78.71333333333332,1,0.5660000000000001,472.28,11.0,4.74,1,0,1,Programming,High,Short,High,Junior,1,472.28
+CR00021,TC00010,Data Analysis with Python,Frances Sanchez,4,0.0,1,0.436,0.0,1.2,3.6,2,1,1,Data Science,Free,Short,High,Junior,2,0.0
+CR00052,TC00048,JavaScript Mastery,Theresa Gonzalez,1,0.0,7,0.636,0.0,40.76,2.2,1,0,1,Web Development,Free,Long,Low,Mid,0,0.0
