@@ -185,3 +185,19 @@ Colab CV RMSE: RF 2.792, GB 2.857, Lasso 3.181, Ridge 3.194, Linear 3.211. Deriv
 Versions (Colab): Python 3.13.18, scikit-learn 1.6.1, pandas 2.2.3, numpy 2.4.6, joblib 1.6.0 -> pinned in requirements.txt; streamlit, plotly, matplotlib still unpinned. Streamlit Cloud must run Python 3.13.
 The 5 .joblib files must be the Colab ones (sklearn 1.6.1) from Drive models/ - never commit files written by the local anaconda (1.0.2).
 Why RF/GB jump on the new-course example (traced locally, for paper + app): the tree models split teacher_rating_score at 0.897 (rating 4.49); every training row above it (87) belongs to Miller or Levine (mean H2 27.02, past_enrollments never below 15; all other rows average 2.51). RF 18.15 = 148 trees averaging 32.6 + 152 trees averaging 4.1; with rating 0.8 no tree exceeds 10. Linear models have no threshold: +0.1 score changes Linear by -0.14. In training, 22 no-history Senior offerings of other teachers average 1.14, so ~3 is the credible forecast and ~18-20 is an artefact.
+
+## 2026-12-23 - Step 7 design (model evaluation)
+Loads the 5 saved Colab models, predicts the 178 test rows once (negatives clipped to 0), revenue = prediction x CoursePrice. Metrics: MAE, RMSE, R2 for enrollments and revenue. Reference row "Same as last half" (Jul-Dec = Jan-Jun) shows what no model at all would score.
+Test, enrollments MAE/RMSE/R2 | revenue MAE/RMSE/R2 (local reference run):
+- RF 1.792/3.266/0.904 | 97.087/296.840/0.957; GB 1.819/3.290/0.903 | 97.253/286.526/0.960; Linear 2.085/3.780/0.872 | 111.026/332.083/0.946; Lasso 2.080/3.795/0.871 | 105.367/321.225/0.949; Ridge 2.077/3.808/0.870 | 106.661/322.249/0.949; Same as last half 2.382/4.024/0.854 | 111.197/367.958/0.934.
+Best model = Random Forest: chosen on CV RMSE (2.792), confirmed on test. GB is practically tied and slightly better on revenue RMSE. All five beat the no-model reference.
+By teacher group (test, RF): top two 23 rows R2 0.622, others 155 rows MAE 1.238, R2 0.668 - the overall 0.904 is lifted by the gap between the two groups.
+Course/category revenue: backtest over all 887 offerings, each predicted by a fold model that did not train on it (RF settings), then summed. Total 439,952 vs actual 448,274 (-1.9%). Category revenue R2 0.983, MAE 3,162; course revenue R2 0.979, MAE 862.
+**Honest limits for the paper:** (1) A simple guess - every course gets the average Jan-Jun enrollments x its price - does as well or better at course and category level (figures printed in the notebook), because price differs a lot between courses and demand does not; course-level enrollment R2 is -0.139. The model's value is at offering level (which teacher sells). (2) The 887 offerings are the pairs that sold at least once in 2025, so an offering with no Jan-Jun sales always has at least 1 in Jul-Dec (202 rows, 269 of 4,989 enrollments): forecasts for no-history pairs assume the course sells at all.
+Figures 08 model scores, 09 actual vs predicted, 10 category forecast. Tables saved to data/processed: model_scores.csv, course_forecast.csv, category_forecast.csv.
+
+## 2026-12-24 - Step 7 done (verified in pipeline_notebooks/07_model_evaluation.ipynb)
+src/model_evaluation.py = user's code verbatim. User's names: BEST_MODEL_FROM_GRID_CV_ON_TRAIN, score keys MAE / r2_score / RMSE (columns enrollments_r2_score, revenue_r2_score), forecast columns "Predicted enrollments" / "Predicted revenue", summary columns predicted_enrollments / predicted_revenue.
+All Colab numbers equal the design entry above. Simple guess (83.52 enrollments x price) vs model, MAE / R2: course 631.781/0.986 vs 861.713/0.979; category 2189.660/0.987 vs 3162.321/0.983.
+Figures 08-10 are the exact Colab images. The three CSV tables were written locally by this module (same numbers as Colab).
+Chart labels in 08 and 09 cleaned by the user in the final notebook run; src and images match it.
